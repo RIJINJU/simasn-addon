@@ -1,5 +1,6 @@
 {
-  "versi": "2.0.0",
-  "tautan": "https://github.com/RIJINJU/simasn-addon/releases/download/v2.0.0/simasn-auto-aktivitas-addon.zip",
-  "catatan": "Rilis v2.0.0: profil TTD Bendahara dan Kepala Dinas bisa diganti per kantor, tampilan rekap bersih, Rekap Admin terkunci saat trial habis."
+  "versi": "2.0.2",
+  "tautan": "https://github.com/RIJINJU/simasn-addon/releases/download/v2.0.2/simasn-auto-aktivitas-addon.zip",
+  "catatan": "Rilis v2.0.2: perbaikan output TPP, indikator header satu baris, tur panduan baru, trial 15 menit, halaman kabur bisa dimatikan, pengisian lebih cepat, mode gelap, statistik capaian, peringatan hari belum genap.",
+  "nomorAdminWa": ""
 }
